@@ -1,0 +1,6 @@
+utilization_band,battery_projects,battery_pct,vehicle_projects,vehicle_pct
+below_10_pct,15,51.72,3,5.17
+10_to_30_pct,5,17.24,7,12.07
+30_to_50_pct,2,6.9,14,24.14
+50_to_70_pct,4,13.79,14,24.14
+70_pct_or_above,3,10.34,20,34.48
