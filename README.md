@@ -1,7 +1,5 @@
 # Industrial Policy and the Erosion of Japan’s Lead in Automotive Batteries
 
-**Ming Yang | Independent research project | 2026**
-
 Japan was an early leader in automotive batteries. Its manufacturers increased output as the industry grew, but their share of the global market fell. Why did public support for manufacturing fail to translate into lasting commercial leadership?
 
 This project looks at how Japan supported battery production as its established automobile industry moved toward electrification. A comparison with China helps explain how policies affecting vehicle demand and access to customers shaped the opportunities available to battery suppliers.
